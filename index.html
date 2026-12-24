@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Bayawan Life</title>
+  <meta name="description" content="Buy the boulevard, build up the barangays. A cozy property-trading board game set in Bayawan City for 2 to 6 players.">
+  <meta name="theme-color" content="#ffd9b8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Bayawan Life">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Inline so it shows even before style.css arrives: never a blank white page while loading or reloading. */
+    html { background: #ffd9b8 linear-gradient(#ffe3c4, #ffcbb6 50%, #f3b9c8) fixed; }
+    #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: 18px; transition: opacity .4s; }
+    #boot img { width: 96px; height: 96px; border-radius: 24px; box-shadow: 0 6px 0 rgba(74, 52, 40, .25); }
+    #boot i { display: inline-block; width: 9px; height: 9px; margin: 0 3px; border-radius: 50%; background: #4a3428; opacity: .35; animation: boot 1s infinite; }
+    #boot i:nth-child(2) { animation-delay: .15s; } #boot i:nth-child(3) { animation-delay: .3s; }
+    @keyframes boot { 30% { opacity: 1; transform: translateY(-5px); } }
+    body.ready #boot { opacity: 0; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <div id="boot"><img src="icons/icon-192.png" alt=""><div><i></i><i></i><i></i></div></div>
+  <section id="home" class="screen"><div id="home-stage" class="stage"></div><div id="home-ui"></div></section>
+  <section id="setup" class="screen"><div id="setup-ui"></div></section>
+  <section id="game" class="screen"></section>
+  <div id="layer"><div id="toasts"></div></div>
+  <script>
+    // Right after an update the host can briefly serve a mix of old and new files, and the game won't start.
+    // If it hasn't started after a few seconds, or a file fails to load, reload once to get a matching set.
+    (function () {
+      var retry = function () {
+        try { if (sessionStorage.getItem('bl-retry')) return; sessionStorage.setItem('bl-retry', '1'); } catch (e) { return; }
+        location.reload();
+      };
+      window.addEventListener('error', function (e) { if (/module|export|import/i.test(String(e.message || ''))) retry(); });
+      setTimeout(function () { if (!document.body.classList.contains('ready')) retry(); }, 6000);
+    })();
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
