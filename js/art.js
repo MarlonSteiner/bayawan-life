@@ -310,6 +310,109 @@ export function tileIcon(look, group) {
       <path d="M27.5,15 L27.5,36 M32.5,14 L32.5,38" stroke="#fff" stroke-width="1.8"/>
       <ellipse cx="30" cy="42" rx="17" ry="5" fill="${C.water}"/>
       <path d="M18,42 q3,-3 6,0 M36,42 q3,-3 6,0" fill="none" stroke="#fff" stroke-width="1.6"/>`);
+    case 'falls7': return flatIcon(`
+      <path d="M2,46 L2,30 L12,30 L12,22 L22,22 L22,13 L38,13 L38,22 L48,22 L48,30 L58,30 L58,46 Z" fill="${C.stoneD}"/>
+      <circle cx="8" cy="22" r="6" fill="${C.leaf}"/><circle cx="52" cy="22" r="6" fill="${C.leaf}"/><circle cx="30" cy="8" r="6" fill="${C.leaf}"/>
+      <path d="M25,13 L35,13 L35,22 L40,22 L40,30 L44,30 L44,40 L16,40 L16,30 L20,30 L20,22 L25,22 Z" fill="${C.water}"/>
+      <path d="M20,22 L40,22 M16,30 L44,30" stroke="#fff" stroke-width="1.8"/>
+      <ellipse cx="30" cy="42" rx="20" ry="5" fill="${C.water}"/>
+      <path d="M17,42 q3,-3 6,0 M37,42 q3,-3 6,0" fill="none" stroke="#fff" stroke-width="1.6"/>`);
+    case 'fallsjungle': return flatIcon(`
+      <path d="M14,46 Q16,16 24,10 L36,10 Q44,16 46,46 Z" fill="#a08a72"/>
+      <path d="M26,10 L34,10 L35,40 L25,40 Z" fill="${C.water}"/>
+      <path d="M28.5,13 L28.5,37 M31.5,12 L31.5,38" stroke="#fff" stroke-width="1.6"/>
+      <ellipse cx="30" cy="42" rx="14" ry="4.5" fill="${C.water}"/>
+      <path d="M2,8 Q14,8 20,24 Q10,20 2,24 Z" fill="${C.leafD}"/><path d="M2,26 Q14,24 18,40 Q8,34 2,40 Z" fill="${C.leaf}"/>
+      <path d="M58,6 Q46,8 40,24 Q50,20 58,24 Z" fill="${C.leaf}"/><path d="M58,26 Q46,26 42,42 Q52,36 58,42 Z" fill="${C.leafD}"/>
+      <path d="M4,16 L16,20 M4,33 L15,36 M56,15 L44,20 M56,34 L45,38" stroke-width="1.3"/>`);
+    case 'fallsgrotto': return flatIcon(`
+      <path d="M2,46 Q4,10 22,6 L38,6 Q56,10 58,46 Z" fill="${C.stoneD}"/>
+      <circle cx="9" cy="16" r="6" fill="${C.leaf}"/><circle cx="51" cy="14" r="6" fill="${C.leaf}"/>
+      <path d="M26,6 L34,6 L34,38 L26,38 Z" fill="${C.water}"/><path d="M30,8 L30,36" stroke="#fff" stroke-width="1.8"/>
+      <path d="M40,40 L40,28 Q46,20 52,28 L52,40 Z" fill="#8a7a6a"/>
+      <path d="M43.5,40 L44.5,30 L47.5,30 L48.5,40 Z" fill="#fff" stroke-width="1.4"/><circle cx="46" cy="28.5" r="2.2" fill="#fff" stroke-width="1.4"/>
+      <path d="M44,33 L48,33" stroke="#7fb4e6" stroke-width="1.6"/>
+      <ellipse cx="28" cy="42" rx="17" ry="4.5" fill="${C.water}"/>
+      <path d="M16,42 q3,-3 6,0 M32,42 q3,-3 6,0" fill="none" stroke="#fff" stroke-width="1.6"/>`);
+    case 'fallswide': return flatIcon(`
+      <path d="M2,40 L2,14 Q30,4 58,14 L58,40 Z" fill="#a9c873"/>
+      <circle cx="7" cy="12" r="5" fill="${C.leaf}"/><circle cx="53" cy="12" r="5" fill="${C.leaf}"/>
+      <path d="M9,12 Q30,6 51,12 L52,38 L8,38 Z" fill="${C.water}"/>
+      <path d="M15,13 L15,34 M22,11 L22,36 M30,10 L30,35 M38,11 L38,36 M45,13 L45,34" stroke="#fff" stroke-width="1.6"/>
+      <path d="M2,38 L58,38 L58,48 L2,48 Z" fill="${C.water}"/>
+      <path d="M8,43 q4,-3 8,0 M26,43 q4,-3 8,0 M44,43 q4,-3 8,0" fill="none" stroke="#fff" stroke-width="1.6"/>`);
+    case 'reserve': return flatIcon(`
+      <path d="M2,36 L58,36 L58,48 L2,48 Z" fill="${C.water}"/>
+      <path d="M8,42 q4,-3 8,0 M40,44 q4,-3 8,0" fill="none" stroke="#fff" stroke-width="1.6"/>
+      <path d="M12,30 Q10,38 6,42 M14,30 L14,42 M16,30 Q18,38 22,42" fill="none" stroke="${C.woodD}" stroke-width="1.8"/>
+      <path d="M40,28 Q38,38 34,42 M42,28 L42,42 M44,28 Q46,38 50,42" fill="none" stroke="${C.woodD}" stroke-width="1.8"/>
+      <ellipse cx="14" cy="22" rx="12" ry="9" fill="${C.leafD}"/><ellipse cx="42" cy="20" rx="14" ry="10" fill="${C.leaf}"/>
+      <ellipse cx="28" cy="26" rx="8" ry="6" fill="${C.leaf}"/>
+      <path d="M24,8 q3,-3 6,0 q3,-3 6,0" fill="none" stroke-width="1.8"/>`);
+    case 'pedicab': return flatIcon(`
+      <path d="M4,26 Q4,16 14,16 L28,16 L28,26 Z" fill="${g}"/>
+      <path d="M4,26 L28,26 L28,38 L6,38 Q4,38 4,36 Z" fill="#fdf6e6"/>
+      <rect x="9" y="28" width="13" height="5" rx="2" fill="${g}"/>
+      <path d="M28,34 L40,34 L46,22 M36,34 L40,22 L46,22 M38,20 L44,20 M46,22 L48,16 L53,16" fill="none" stroke-width="2.4"/>
+      <circle cx="16" cy="41" r="6" fill="#4b4444"/><circle cx="16" cy="41" r="2.2" fill="#d9dde2"/>
+      <circle cx="50" cy="38" r="8" fill="none" stroke="#4b4444" stroke-width="2.6"/><circle cx="36" cy="38" r="2" fill="#4b4444"/>`);
+    case 'netcafe': return flatIcon(`
+      <rect x="4" y="16" width="52" height="30" fill="#fdf6e6"/><rect x="2" y="6" width="56" height="10" rx="2" fill="${g}"/>
+      <text x="30" y="14" text-anchor="middle" font-size="8" font-weight="800" font-family="Fredoka,sans-serif" fill="${C.ink}" stroke="none">NET</text>
+      <rect x="10" y="20" width="18" height="13" rx="2" fill="#4b4444"/><rect x="12" y="22" width="14" height="9" rx="1" fill="#7fdb9a"/>
+      <path d="M19,33 L19,37 M14,37 L24,37" stroke-width="2"/>
+      <rect x="33" y="20" width="18" height="13" rx="2" fill="#4b4444"/><rect x="35" y="22" width="14" height="9" rx="1" fill="#ffb36b"/>
+      <path d="M42,33 L42,37 M37,37 L47,37" stroke-width="2"/>
+      <path d="M4,41 L56,41" stroke-width="2"/>`);
+    case 'conv': return flatIcon(`
+      <rect x="4" y="14" width="52" height="32" fill="#fdf6e6"/>
+      <rect x="2" y="6" width="56" height="9" rx="2" fill="#fff"/>
+      <path d="M3,9 L57,9" stroke="#f3a24f" stroke-width="2.4"/><path d="M3,12 L57,12" stroke="#5fb46a" stroke-width="2.4"/>
+      <rect x="8" y="19" width="20" height="17" rx="1.5" fill="${C.glass}"/><rect x="32" y="19" width="10" height="27" fill="${C.glass}"/><rect x="42" y="19" width="10" height="27" fill="${C.glass}"/>
+      <path d="M10,24 L26,24 M10,29 L26,29" stroke-width="1.4"/><circle cx="14" cy="22" r="1.4" fill="#e2584f" stroke="none"/><circle cx="21" cy="27" r="1.4" fill="#f2c443" stroke="none"/>
+      <text x="18" y="44" text-anchor="middle" font-size="7" font-weight="800" font-family="Fredoka,sans-serif" fill="#e2584f" stroke="none">24H</text>`);
+    case 'fastfood': return flatIcon(`
+      <rect x="4" y="18" width="52" height="28" fill="#e2584f"/><path d="M2,18 L58,18 L54,10 L6,10 Z" fill="#f2c443"/>
+      <rect x="8" y="23" width="26" height="15" rx="2" fill="${C.glass}"/><rect x="39" y="23" width="13" height="23" fill="${C.glass}"/>
+      <path d="M10,38 L32,38" stroke-width="1.4"/>
+      <path d="M16,34 Q15,28 21,28 L27,28 Q32,28 31,34 Z" fill="#d8955a"/><rect x="15.5" y="34" width="16" height="2.6" rx="1.2" fill="#7cc06a" stroke-width="1.2"/>`);
+    case 'school': return flatIcon(`
+      <path d="M8,46 L8,20 M8,20 L8,4" stroke-width="2"/>
+      <path d="M8,5 L22,5 L22,15 L8,15 Z" fill="#fff"/><path d="M8,5 L22,5 L22,10 L8,10 Z" fill="#4a6db0"/><path d="M8,10 L22,10 L22,15 L8,15 Z" fill="#e2584f"/><path d="M8,5 L15,10 L8,15 Z" fill="#fff"/>
+      <circle cx="10.6" cy="10" r="1.3" fill="#f2c443" stroke="none"/>
+      <rect x="16" y="22" width="40" height="24" fill="#fbf1de"/><path d="M13,23 L36,13 L59,23 Z" fill="${g}"/>
+      <rect x="20" y="27" width="8" height="7" rx="1" fill="${C.glass}"/><rect x="44" y="27" width="8" height="7" rx="1" fill="${C.glass}"/>
+      <rect x="31" y="30" width="10" height="16" fill="${C.wood}"/><path d="M36,30 L36,46" stroke-width="1.3"/>
+      <rect x="20" y="38" width="8" height="5" rx="1" fill="${C.glass}"/><rect x="44" y="38" width="8" height="5" rx="1" fill="${C.glass}"/>
+      <path d="M2,46 L58,46" stroke-width="2.4"/>`);
+    case 'talipapa': return flatIcon(`
+      <path d="M10,46 L10,14 M50,46 L50,14" stroke-width="2"/>
+      <path d="M4,16 L56,16 L52,8 L8,8 Z" fill="${g}"/><path d="M4,16 Q10,20 17,16 Q23,20 30,16 Q37,20 43,16 Q49,20 56,16" fill="${g}"/>
+      <rect x="6" y="30" width="48" height="6" fill="${C.wood}"/><path d="M10,36 L10,46 M50,36 L50,46" stroke-width="2.4"/>
+      <path d="M12,28 Q18,22 24,28 Q18,32 12,28 Z M24,28 L28,25 L28,31 Z" fill="${C.glassSh}"/><circle cx="15" cy="27" r="0.9" fill="${C.ink}" stroke="none"/>
+      <path d="M32,28 Q38,22 44,28 Q38,32 32,28 Z M44,28 L48,25 L48,31 Z" fill="${C.glassSh}"/><circle cx="35" cy="27" r="0.9" fill="${C.ink}" stroke="none"/>
+      <rect x="26" y="40" width="10" height="6" rx="1" fill="#fdf6e6"/><circle cx="20" cy="42" r="3" fill="#e2584f"/><circle cx="43" cy="42" r="3" fill="${C.leaf}"/>`);
+    case 'campus': return building({ w: 50, d: 30, h: 28, wall: '#f3ead8', roof: shade(g, 0.25), type: 'flat', win: 'tower', accent: g }).svg;
+    case 'bank': return flatIcon(`
+      <path d="M4,18 L30,4 L56,18 Z" fill="${g}"/><rect x="6" y="18" width="48" height="5" fill="#fdf6e6"/>
+      <circle cx="30" cy="12.5" r="4" fill="#f2c443" stroke-width="1.4"/>
+      <rect x="9" y="23" width="6" height="17" fill="#fdf6e6"/><rect x="19" y="23" width="6" height="17" fill="#fdf6e6"/>
+      <rect x="35" y="23" width="6" height="17" fill="#fdf6e6"/><rect x="45" y="23" width="6" height="17" fill="#fdf6e6"/>
+      <rect x="27" y="27" width="6" height="13" fill="${C.wood}"/>
+      <rect x="4" y="40" width="52" height="6" fill="#e0d8c7"/>`);
+    case 'square': return flatIcon(`
+      <ellipse cx="30" cy="40" rx="28" ry="7" fill="${C.stone}"/>
+      <path d="M2,10 Q16,18 30,10 Q44,18 58,10" fill="none" stroke-width="1.4"/>
+      ${[[8, 12.4], [16, 14.2], [24, 12.4], [36, 12.4], [44, 14.2], [52, 12.4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#fff7c2" stroke-width="1.2"/>`).join('')}
+      <path d="M14,40 L14,24 M46,40 L46,24" stroke-width="2"/>
+      <path d="M4,26 Q14,16 24,26 Z" fill="${g}"/><path d="M36,26 Q46,16 56,26 Z" fill="#e2584f"/>
+      <rect x="24" y="30" width="12" height="7" rx="1.5" fill="${C.wood}"/><path d="M26,30 L26,26 M34,30 L34,26 M24,26 L36,26" stroke-width="1.6"/>`);
+    case 'hotel': return flatIcon(`
+      <rect x="12" y="10" width="36" height="36" fill="#f3ead8"/><rect x="10" y="4" width="40" height="7" rx="2" fill="${g}"/>
+      <text x="30" y="9.6" text-anchor="middle" font-size="5.6" font-weight="800" font-family="Fredoka,sans-serif" fill="#fff" stroke="none">HOTEL</text>
+      ${[14, 22, 30].map((y) => [16, 26, 36].map((x) => `<rect x="${x}" y="${y}" width="7" height="5" rx="1" fill="${C.glass}" stroke-width="1.4"/>`).join('')).join('')}
+      <rect x="25" y="38" width="10" height="8" fill="${C.glass}"/><path d="M20,38 L40,38" stroke-width="2.4"/>
+      <circle cx="6" cy="40" r="5" fill="${C.leaf}"/><circle cx="54" cy="40" r="5" fill="${C.leaf}"/>`);
     case 'cave': return flatIcon(`
       <path d="M4,44 Q8,8 30,7 Q52,8 56,44 Z" fill="${C.stoneD}"/>
       <circle cx="13" cy="15" r="6" fill="${C.leaf}"/><circle cx="48" cy="13" r="5" fill="${C.leaf}"/>
